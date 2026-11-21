@@ -73,7 +73,7 @@
      "d": "275 g de papa a la francesa + 2 muslos de pollo broaster + miel + tomate",
      "p": 13500,
      "old": 0,
-     "img": "img/combo-pareja-muslos.jpg",
+     "img": "img/combo-pareja-muslos-mwqw6rq50.jpg",
      "soldout": false,
      "hide": false
     },
@@ -192,6 +192,20 @@
      "p": 4000,
      "old": 0,
      "img": "img/porcion-de-papas-a-la-francesa.jpg",
+     "soldout": false,
+     "hide": false
+    }
+   ]
+  },
+  {
+   "cat": "OFERTA",
+   "items": [
+    {
+     "n": "Alitas a la BBQ x6",
+     "d": "6 Alitas a la BBQ + 250 gm de papas a la francesa + gaseosa 1 L ",
+     "p": 19900,
+     "old": 22000,
+     "img": "img/alitas-a-la-bbq-x6-mwqw6rq71.jpg",
      "soldout": false,
      "hide": false
     }
