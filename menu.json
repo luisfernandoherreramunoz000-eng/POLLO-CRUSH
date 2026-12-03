@@ -130,58 +130,87 @@
      "cat": "Combos",
      "items": [
       {
-       "n": "Combo individual ala",
+       "n": "Combo individual muslo",
        "d": "175 g de papa a la francesa + 1 ala de pollo broaster completa + miel + tomate",
        "p": 8000,
        "old": 9000,
        "img": "img/combo-individual-ala.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
-       "n": "Combo individual muslo",
+       "n": "Combo individual ala",
        "d": "175 g de papa a la francesa + 1 muslo de pollo broaster + miel + tomate",
        "p": 8000,
        "old": 0,
        "img": "img/combo-individual-muslo.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Combo individual contramuslo",
        "d": "175 g de papa a la francesa + 1 contramuslo de pollo broaster + miel + tomate",
        "p": 9900,
        "old": 0,
-       "img": "img/combo-individual-contramuslo.jpg",
+       "img": "img/combo-individual-contramuslo-mx73e8zx0.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Combo individual pechuga",
        "d": "175 g de papa a la francesa + 1 pechuga abierta de pollo broaster + miel + tomate",
        "p": 10900,
        "old": 0,
-       "img": "img/combo-individual-pechuga.jpg",
+       "img": "img/combo-individual-pechuga-mx73e8zy1.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Combo pareja alas",
        "d": "275 g de papa a la francesa + 2 alas de pollo broaster + miel + tomate",
        "p": 13500,
        "old": 15500,
-       "img": "img/combo-pareja-alas.jpg",
+       "img": "img/combo-pareja-alas-mx73e8zy2.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": [
+        {
+         "name": "Presas ",
+         "type": "single",
+         "required": true,
+         "choices": [
+          {
+           "n": "2 muslos",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "2 alas",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "1 muslo 1 ala",
+           "extra": 0,
+           "soldout": false
+          }
+         ]
+        }
+       ]
       },
       {
        "n": "Combo pareja muslos",
        "d": "275 g de papa a la francesa + 2 muslos de pollo broaster + miel + tomate",
        "p": 13500,
        "old": 15500,
-       "img": "img/combo-pareja-muslos.jpg",
+       "img": "img/combo-pareja-muslos-mx73e8zy3.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Combo pareja muslo y ala",
@@ -190,7 +219,8 @@
        "old": 0,
        "img": "img/combo-pareja-muslo-y-ala.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Cuarto muslo y contramuslo",
@@ -199,7 +229,8 @@
        "old": 0,
        "img": "img/cuarto-muslo-y-contramuslo.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Cuarto pechuga y ala",
@@ -208,7 +239,8 @@
        "old": 0,
        "img": "img/cuarto-pechuga-y-ala.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Medio pollo",
@@ -217,7 +249,8 @@
        "old": 0,
        "img": "img/medio-pollo.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "1 pollo entero",
@@ -226,9 +259,11 @@
        "old": 0,
        "img": "img/1-pollo-entero.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       }
-     ]
+     ],
+     "options": []
     },
     {
      "cat": "Especiales",
@@ -240,7 +275,8 @@
        "old": 0,
        "img": "img/salchicrush.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       },
       {
        "n": "Mini Crush",
@@ -249,9 +285,11 @@
        "old": 0,
        "img": "img/mini-crush.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       }
-     ]
+     ],
+     "options": []
     },
     {
      "cat": "Adiciones",
@@ -263,9 +301,11 @@
        "old": 0,
        "img": "img/porcion-de-papas-a-la-francesa.jpg",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       }
-     ]
+     ],
+     "options": []
     },
     {
      "cat": "Bebidas",
@@ -390,9 +430,11 @@
        "old": 0,
        "img": "",
        "soldout": false,
-       "hide": false
+       "hide": false,
+       "options": []
       }
-     ]
+     ],
+     "options": []
     }
    ]
   }
@@ -402,58 +444,87 @@
    "cat": "Combos",
    "items": [
     {
-     "n": "Combo individual ala",
+     "n": "Combo individual muslo",
      "d": "175 g de papa a la francesa + 1 ala de pollo broaster completa + miel + tomate",
      "p": 8000,
      "old": 9000,
      "img": "img/combo-individual-ala.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
-     "n": "Combo individual muslo",
+     "n": "Combo individual ala",
      "d": "175 g de papa a la francesa + 1 muslo de pollo broaster + miel + tomate",
      "p": 8000,
      "old": 0,
      "img": "img/combo-individual-muslo.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Combo individual contramuslo",
      "d": "175 g de papa a la francesa + 1 contramuslo de pollo broaster + miel + tomate",
      "p": 9900,
      "old": 0,
-     "img": "img/combo-individual-contramuslo.jpg",
+     "img": "img/combo-individual-contramuslo-mx73e8zx0.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Combo individual pechuga",
      "d": "175 g de papa a la francesa + 1 pechuga abierta de pollo broaster + miel + tomate",
      "p": 10900,
      "old": 0,
-     "img": "img/combo-individual-pechuga.jpg",
+     "img": "img/combo-individual-pechuga-mx73e8zy1.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Combo pareja alas",
      "d": "275 g de papa a la francesa + 2 alas de pollo broaster + miel + tomate",
      "p": 13500,
      "old": 15500,
-     "img": "img/combo-pareja-alas.jpg",
+     "img": "img/combo-pareja-alas-mx73e8zy2.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": [
+      {
+       "name": "Presas ",
+       "type": "single",
+       "required": true,
+       "choices": [
+        {
+         "n": "2 muslos",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "2 alas",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "1 muslo 1 ala",
+         "extra": 0,
+         "soldout": false
+        }
+       ]
+      }
+     ]
     },
     {
      "n": "Combo pareja muslos",
      "d": "275 g de papa a la francesa + 2 muslos de pollo broaster + miel + tomate",
      "p": 13500,
      "old": 15500,
-     "img": "img/combo-pareja-muslos.jpg",
+     "img": "img/combo-pareja-muslos-mx73e8zy3.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Combo pareja muslo y ala",
@@ -462,7 +533,8 @@
      "old": 0,
      "img": "img/combo-pareja-muslo-y-ala.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Cuarto muslo y contramuslo",
@@ -471,7 +543,8 @@
      "old": 0,
      "img": "img/cuarto-muslo-y-contramuslo.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Cuarto pechuga y ala",
@@ -480,7 +553,8 @@
      "old": 0,
      "img": "img/cuarto-pechuga-y-ala.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Medio pollo",
@@ -489,7 +563,8 @@
      "old": 0,
      "img": "img/medio-pollo.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "1 pollo entero",
@@ -498,9 +573,11 @@
      "old": 0,
      "img": "img/1-pollo-entero.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     }
-   ]
+   ],
+   "options": []
   },
   {
    "cat": "Especiales",
@@ -512,7 +589,8 @@
      "old": 0,
      "img": "img/salchicrush.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     },
     {
      "n": "Mini Crush",
@@ -521,9 +599,11 @@
      "old": 0,
      "img": "img/mini-crush.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     }
-   ]
+   ],
+   "options": []
   },
   {
    "cat": "Adiciones",
@@ -535,9 +615,11 @@
      "old": 0,
      "img": "img/porcion-de-papas-a-la-francesa.jpg",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     }
-   ]
+   ],
+   "options": []
   },
   {
    "cat": "Bebidas",
@@ -662,9 +744,11 @@
      "old": 0,
      "img": "",
      "soldout": false,
-     "hide": false
+     "hide": false,
+     "options": []
     }
-   ]
+   ],
+   "options": []
   }
  ]
 }
